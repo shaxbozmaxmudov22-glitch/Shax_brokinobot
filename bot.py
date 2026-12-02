@@ -4,8 +4,7 @@ import telebot
 TOKEN = os.getenv("")
 
 if not TOKEN:
-    raise RuntimeError("HTTP API:
-9272934960:AAEktDuF9dIgGESwt1teGpYwrcvNBzDjm6M")
+    raise RuntimeError("Bot tokeni")
 
 bot = telebot.TeleBot(TOKEN)
 
@@ -16,4 +15,3 @@ def start(message):
     bot.reply_to(message, "Assalomu alaykum! 🎬 Kino kodini yuboring.")
 
 bot.infinity_polling()
- 9272934960:AAEktDuF9dIgGESwt1teGpYwrcvNBzDjm6M
