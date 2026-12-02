@@ -4,7 +4,7 @@ import telebot
 TOKEN = os.getenv("")
 
 if not TOKEN:
-    raise RuntimeError("Bot tokeni")
+    raise RuntimeError(" TOKEN = "YOUR_NEW_TOKEN")
 
 bot = telebot.TeleBot(TOKEN)
 
